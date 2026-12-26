@@ -35,4 +35,6 @@
  */
 dependencies {
     implementation(rfg.deobf(project.files("libs/plantmegapack-4.33-1.7.10-1492.jar")))
+
+    testImplementation("junit:junit:4.13.2")
 }

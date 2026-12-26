@@ -8,7 +8,7 @@ import com.gtnewhorizon.gtnhmixins.builders.MixinBuilder;
 public enum PMPFixMixins implements IMixins {
 
     FIX_GENERAL(Side.COMMON, Phase.LATE, () -> true, "PMPGenVineMixin", "PMPWorldGeneratorMixin", "PMPGenBaseMixin",
-        "PMPGenAquaticMixin", "PMPBlockPlantMixin"),
+        "PMPGenAquaticMixin", "PMPBlockPlantMixin", "PMPBlocksMixin"),
     FIX_CASCADE_CHUNKLOADING(Side.COMMON, Phase.EARLY, () -> true, "MixinChunkProviderServer");
 
     private final MixinBuilder builder;
